@@ -1,0 +1,49 @@
+.writing {
+  border-top: 1px solid var(--border);
+}
+
+.writing__list {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  max-width: 42rem;
+}
+
+.writing__list li + li {
+  margin-top: 0.35rem;
+}
+
+.writing__list a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.writing__list a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--border-strong);
+}
+
+.writing__title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.writing__date {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  align-self: center;
+}
+
+.writing__more {
+  margin-top: 0.25rem;
+}
